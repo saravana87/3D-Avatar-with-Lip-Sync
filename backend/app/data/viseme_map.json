@@ -1,0 +1,121 @@
+{
+  "default": {
+    "jawOpen": 0.0,
+    "mouthClose": 1.0,
+    "mouthSmile_L": 0.0,
+    "mouthSmile_R": 0.0,
+    "mouthFunnel": 0.0,
+    "mouthPucker": 0.0,
+    "mouthWide": 0.0,
+    "mouthDimple_L": 0.0,
+    "mouthDimple_R": 0.0,
+    "mouthUpperUp_L": 0.0,
+    "mouthUpperUp_R": 0.0,
+    "mouthLowerDown_L": 0.0,
+    "mouthLowerDown_R": 0.0,
+    "tongueOut": 0.0
+  },
+  "0": {
+    "jawOpen": 0.05,
+    "mouthClose": 0.9
+  },
+  "1": {
+    "jawOpen": 0.4,
+    "mouthFunnel": 0.25,
+    "mouthClose": 0.1
+  },
+  "2": {
+    "jawOpen": 0.55,
+    "mouthFunnel": 0.3,
+    "mouthClose": 0.0
+  },
+  "3": {
+    "jawOpen": 0.6,
+    "mouthPucker": 0.35
+  },
+  "4": {
+    "jawOpen": 0.35,
+    "mouthClose": 0.15,
+    "mouthUpperUp_L": 0.2,
+    "mouthUpperUp_R": 0.2
+  },
+  "5": {
+    "jawOpen": 0.32,
+    "mouthWide": 0.2
+  },
+  "6": {
+    "jawOpen": 0.28,
+    "mouthSmile_L": 0.2,
+    "mouthSmile_R": 0.2
+  },
+  "7": {
+    "jawOpen": 0.5,
+    "mouthPucker": 0.3
+  },
+  "8": {
+    "jawOpen": 0.45,
+    "mouthPucker": 0.45
+  },
+  "9": {
+    "jawOpen": 0.35,
+    "mouthWide": 0.2,
+    "mouthDimple_L": 0.1,
+    "mouthDimple_R": 0.1
+  },
+  "10": {
+    "jawOpen": 0.48,
+    "mouthPucker": 0.4,
+    "mouthClose": 0.05
+  },
+  "11": {
+    "jawOpen": 0.38,
+    "mouthWide": 0.25
+  },
+  "12": {
+    "jawOpen": 0.35,
+    "mouthWide": 0.3
+  },
+  "13": {
+    "jawOpen": 0.4,
+    "mouthPucker": 0.25,
+    "mouthWide": 0.15
+  },
+  "14": {
+    "jawOpen": 0.55,
+    "mouthFunnel": 0.35
+  },
+  "15": {
+    "jawOpen": 0.2,
+    "mouthSmile_L": 0.15,
+    "mouthSmile_R": 0.15
+  },
+  "16": {
+    "jawOpen": 0.25,
+    "mouthPucker": 0.3
+  },
+  "17": {
+    "jawOpen": 0.22,
+    "mouthWide": 0.25
+  },
+  "18": {
+    "jawOpen": 0.18,
+    "mouthWide": 0.35
+  },
+  "19": {
+    "jawOpen": 0.2,
+    "mouthSmile_L": 0.2,
+    "mouthSmile_R": 0.2,
+    "mouthDimple_L": 0.15,
+    "mouthDimple_R": 0.15
+  },
+  "20": {
+    "jawOpen": 0.25,
+    "mouthWide": 0.3,
+    "tongueOut": 0.2
+  },
+  "21": {
+    "jawOpen": 0.27,
+    "mouthWide": 0.32,
+    "tongueOut": 0.25
+  }
+}
